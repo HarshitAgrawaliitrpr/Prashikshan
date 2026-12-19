@@ -1,0 +1,8 @@
+{
+  "manifest_version": 3,
+  "name": "Parikshan (unofficial demo)",
+  "version": "0.1",
+  "content_scripts": [
+    { "matches": ["https://*.confirmtkt.com/*"], "js": ["content.js"] }
+  ]
+}
